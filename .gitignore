@@ -1,0 +1,15 @@
+# test data and judge artifacts
+data/
+sample/
+output/
+source/
+*.in
+*.out
+*.ans
+*.cdf
+result.html
+*.xlsx
+*.zip
+# compiled binaries
+*.o
+*.exe
