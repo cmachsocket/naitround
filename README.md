@@ -17,9 +17,8 @@
 
 ## 题面与题解
 
-- [NAIT Round 1988.pdf](<NAIT Round 1988.pdf>)
-- [NAIT Round 1988 题解.pdf](<NAIT Round 1988 题解.pdf>)
-- [Markdown 题面](<记录/退役/NAIT Round 1988.md>)
+- 题面：[Markdown](<记录/退役/NAIT Round 1988.md>) / [PDF](<NAIT Round 1988.pdf>)
+- 题解：[Markdown](<记录/退役/NAIT Round 1988 题解.md>) / [PDF](<NAIT Round 1988 题解.pdf>)
 
 ## 编译与生成数据
 
